@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Runtime artifacts
+data/hjcap.db
+data/hjcap.db-journal
+data/hjcap.db-wal
+data/hjcap.db-shm
+data/reports/*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
